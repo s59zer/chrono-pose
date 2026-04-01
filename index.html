@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chrono Pose — Construction & Rénovation BTP | Nord (59) Pas-de-Calais (62)</title>
+  <meta name="description" content="Chrono Pose — Zarrou Zine, spécialiste BTP construction et rénovation. Toiture, salle de bain, carrelage, cuisine, façades. Nord (59) et Pas-de-Calais (62). Devis gratuit.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ════ HEADER ════ -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#" class="site-logo">
+        <img id="site-logo" src="img/logo.png" alt="Logo Chrono Pose" class="logo-img">
+        <div class="logo-text">
+          <span class="logo-name">CHRONO POSE</span>
+          <span class="logo-sub">Constructions &amp; Rénovations · BTP</span>
+        </div>
+      </a>
+      <nav class="site-nav" id="site-nav">
+        <a href="#apropos">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <button class="nav-cta js-open-devis">Devis gratuit</button>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ════ MOBILE DRAWER ════ -->
+  <div class="nav-drawer" id="nav-drawer" aria-hidden="true">
+    <nav class="drawer-nav">
+      <a href="#apropos"      class="drawer-link">À propos</a>
+      <a href="#services"     class="drawer-link">Services</a>
+      <a href="#realisations" class="drawer-link">Réalisations</a>
+      <a href="#garanties"    class="drawer-link">Garanties</a>
+      <a href="#faq"          class="drawer-link">FAQ</a>
+      <a href="#contact"      class="drawer-link">Contact</a>
+      <button class="drawer-cta js-open-devis">Demander un devis gratuit</button>
+    </nav>
+    <div class="drawer-contact">
+      <a href="tel:0699421064">06 99 42 10 64</a>
+      <a href="mailto:chronopose59@gmail.com">Chronopose59@gmail.com</a>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+  <!-- ════ HERO ════ -->
+  <section class="hero" id="hero">
+    <!-- Diagonale inspirée de la carte de visite -->
+    <div class="hero-diagonal"></div>
+    <div class="hero-diagonal-line"></div>
+
+    <div class="hero-content">
+      <!-- Icônes BTP signalétique -->
+      <div class="hero-btp-icons">
+        <!-- Casque chantier -->
+        <div class="btp-icon" title="Sécurité chantier">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 18h20v2a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-2z"/>
+            <path d="M12 3C8 3 4.5 6 4 10H20C19.5 6 16 3 12 3z"/>
+            <path d="M12 3v7M4 10H2M22 10h-2"/>
+          </svg>
+          <span>Sécurité</span>
+        </div>
+        <!-- Marteau -->
+        <div class="btp-icon" title="Construction">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 5l4 4-9.5 9.5-4-4L15 5z"/>
+            <path d="M9.5 14.5L4 20"/>
+            <path d="M15 5l2-2 2 2-2 2-2-2z"/>
+          </svg>
+          <span>Construction</span>
+        </div>
+        <!-- Brique / Maison -->
+        <div class="btp-icon" title="Rénovation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+          <span>Rénovation</span>
+        </div>
+        <!-- Règle / Niveau -->
+        <div class="btp-icon" title="Précision">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="10" width="20" height="4" rx="1"/>
+            <line x1="7" y1="10" x2="7" y2="7"/>
+            <line x1="12" y1="10" x2="12" y2="6"/>
+            <line x1="17" y1="10" x2="17" y2="7"/>
+          </svg>
+          <span>Précision</span>
+        </div>
+      </div>
+
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        Votre entreprise de BTP en Rénovation &amp; Construction — Nord (59) &amp; Pas-de-Calais (62)
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-main">CHRONO POSE</span>
+        <span class="hero-title-slash">/</span>
+      </h1>
+      <p class="hero-slogan">
+        LA MAÎTRISE DU CHANTIER,<br>
+        <span class="slogan-accent">DU SOL AU TOIT !</span>
+      </p>
+      <p class="hero-sub">Spécialiste BTP — Constructions &amp; Rénovations<br>Zarrou Zine · 20 ans d'expertise</p>
+      <div class="hero-actions">
+        <button class="btn-hero js-open-devis">Devis gratuit</button>
+        <a href="tel:0699421064" class="btn-hero-outline">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.5a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.42 18z"/></svg>
+          06 99 42 10 64
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hstat">
+        <span class="hstat-num">20</span>
+        <span class="hstat-unit">ans</span>
+        <span class="hstat-label">d'expérience</span>
+      </div>
+      <div class="hstat-sep"></div>
+      <div class="hstat">
+        <span class="hstat-num">500</span>
+        <span class="hstat-unit">+</span>
+        <span class="hstat-label">projets réalisés</span>
+      </div>
+      <div class="hstat-sep"></div>
+      <div class="hstat">
+        <span class="hstat-num">2</span>
+        <span class="hstat-unit">dép.</span>
+        <span class="hstat-label">zone d'intervention</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-track"><div class="scroll-thumb"></div></div>
+      <span>Défiler</span>
+    </div>
+  </section>
+
+  <!-- ════ À PROPOS ════ -->
+  <section class="section section-apropos" id="apropos">
+    <div class="container">
+      <div class="apropos-grid">
+        <div class="apropos-left reveal">
+          <span class="badge">À propos</span>
+          <h2 class="section-title">L'expertise familiale<br>au service de chaque chantier</h2>
+          <p class="section-text">Fondée en <strong>2020</strong> par <strong>Zarrou Zine</strong>, Chrono Pose est le fruit de <strong>20 ans de passion terrain</strong> pour le BTP. Une structure à taille humaine, réactive, honnête — où chaque client est traité comme un partenaire.</p>
+          <p class="section-text">De la rénovation intérieure à la couverture, du carrelage à la façade — nous gérons l'intégralité de votre projet, du sol au toit, avec le même niveau d'exigence.</p>
+          <p class="section-text">Implantés à <strong>Lille</strong>, nous intervenons dans tout le <strong>Nord&nbsp;(59)</strong> et le <strong>Pas-de-Calais&nbsp;(62)</strong>.</p>
+          <button class="btn-primary js-open-devis">Parler de mon projet</button>
+        </div>
+        <div class="apropos-right">
+          <div class="apropos-card reveal reveal--delay-1">
+            <span class="acard-num">20</span><span class="acard-unit">ans</span>
+            <span class="acard-label">d'expertise terrain</span>
+          </div>
+          <div class="apropos-card apropos-card--blue reveal reveal--delay-2">
+            <span class="acard-num">2020</span>
+            <span class="acard-label">création de l'entreprise</span>
+          </div>
+          <div class="apropos-card reveal reveal--delay-3">
+            <span class="acard-num">59·62</span>
+            <span class="acard-label">zone d'intervention</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ SERVICES ════ -->
+  <section class="section section-services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Nos services</span>
+        <h2 class="section-title">Tous vos travaux,<br>un seul interlocuteur</h2>
+        <p class="section-intro">Du gros œuvre à la finition, nous prenons en charge l'intégralité de votre projet — clé en main.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M6 22L24 8L42 22V42H30V30H18V42H6V22Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="sc-title">Toiture</h3>
+          <p class="sc-desc">Pose, réfection et entretien de couverture. Ardoise, tuiles, zinguerie — protection durable garantie.</p>
+        </div>
+
+        <div class="service-card service-card--accent reveal reveal--delay-1">
+          <span class="sc-badge">Clé en main</span>
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="8" width="36" height="32" rx="4" stroke="currentColor" stroke-width="2.5"/><path d="M6 20H42" stroke="currentColor" stroke-width="2.5"/><circle cx="18" cy="34" r="4" stroke="currentColor" stroke-width="2.5"/><path d="M26 30H38M26 34H34M26 38H38" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="sc-title">Salle de bain</h3>
+          <p class="sc-desc">Rénovation complète : démolition, plomberie, carrelage, sanitaires, douche italienne, luminaires.</p>
+        </div>
+
+        <div class="service-card reveal reveal--delay-2">
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="10" width="32" height="28" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M8 24H40M24 10V38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="sc-title">Carrelage</h3>
+          <p class="sc-desc">Sol et mur, intérieur et extérieur. Grands formats, mosaïques, joints fins — finition parfaite.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="16" width="36" height="22" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M14 16V12M34 16V12M6 24H42" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><rect x="18" y="28" width="6" height="10" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 class="sc-title">Cuisine</h3>
+          <p class="sc-desc">Aménagement complet : mobilier, plan de travail, électroménager encastré, crédence carrelée.</p>
+        </div>
+
+        <div class="service-card reveal reveal--delay-1">
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M10 38 Q14 12 24 16 Q34 20 38 38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M10 38H38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="sc-title">Peinture &amp; Enduit</h3>
+          <p class="sc-desc">Intérieure et extérieure, préparation de supports, enduit de façade — rendu impeccable.</p>
+        </div>
+
+        <div class="service-card reveal reveal--delay-2">
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="32" height="32" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M8 18H40M8 28H40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M18 8V18M18 28V38M30 8V18M30 28V38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="sc-title">Placo &amp; Cloisons</h3>
+          <p class="sc-desc">Création de cloisons, doublage, isolation thermique et acoustique — intérieur optimisé.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 42V18L24 6L40 18V42" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><rect x="19" y="30" width="10" height="12" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3 class="sc-title">Façades</h3>
+          <p class="sc-desc">Ravalement, ITE, bardage — valorisez votre bien dès le premier regard.</p>
+        </div>
+
+        <div class="service-card reveal reveal--delay-2">
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="32" height="32" rx="3" stroke="currentColor" stroke-width="2.5"/>
+              <line x1="8" y1="24" x2="40" y2="24" stroke="currentColor" stroke-width="2.5"/>
+              <line x1="24" y1="8" x2="24" y2="40" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M14 4L8 8M34 4L40 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="sc-title">Velux &amp; Fenêtres</h3>
+          <p class="sc-desc">Pose et remplacement de Velux, fenêtres de toit, lucarnes — apport de lumière naturelle et isolation optimale.</p>
+        </div>
+
+        <div class="service-card service-card--cta reveal reveal--delay-1">
+          <h3 class="sc-title">Votre projet ?</h3>
+          <p class="sc-desc">Un projet spécifique ? Nous étudions toutes les demandes, même les plus atypiques.</p>
+          <button class="btn-outline js-open-devis">Nous contacter →</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ RÉALISATIONS ════ -->
+  <section class="section section-realisations" id="realisations">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Réalisations</span>
+        <h2 class="section-title">Nos chantiers<br>parlent pour nous</h2>
+        <p class="section-intro">Quelques exemples de transformations réalisées dans le Nord et le Pas-de-Calais.</p>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-item reveal" data-index="0">
+          <div class="gimg-wrap">
+            <img src="img/realisations/image%20salle%20de%20bain%201%20.jpeg" alt="Salle de bain rénovée — Chrono Pose" loading="lazy">
+            <div class="goverlay"><span class="gzoom">+</span></div>
+          </div>
+          <span class="gcaption">Salle de bain</span>
+        </div>
+        <div class="gallery-item reveal reveal--delay-1" data-index="1">
+          <div class="gimg-wrap">
+            <img src="img/realisations/image%20carrelage%201.jpeg" alt="Pose carrelage — Chrono Pose" loading="lazy">
+            <div class="goverlay"><span class="gzoom">+</span></div>
+          </div>
+          <span class="gcaption">Carrelage</span>
+        </div>
+        <div class="gallery-item reveal reveal--delay-2" data-index="2">
+          <div class="gimg-wrap">
+            <img src="img/realisations/image%20cuisine%20.jpeg" alt="Rénovation cuisine — Chrono Pose" loading="lazy">
+            <div class="goverlay"><span class="gzoom">+</span></div>
+          </div>
+          <span class="gcaption">Cuisine</span>
+        </div>
+        <div class="gallery-item reveal" data-index="3">
+          <div class="gimg-wrap">
+            <img src="img/realisations/image%20cuisine%202%20.jpeg" alt="Cuisine moderne — Chrono Pose" loading="lazy">
+            <div class="goverlay"><span class="gzoom">+</span></div>
+          </div>
+          <span class="gcaption">Cuisine moderne</span>
+        </div>
+        <div class="gallery-item reveal reveal--delay-1" data-index="4">
+          <div class="gimg-wrap">
+            <img src="img/realisations/image%20cuisine%203.jpeg" alt="Cuisine équipée — Chrono Pose" loading="lazy">
+            <div class="goverlay"><span class="gzoom">+</span></div>
+          </div>
+          <span class="gcaption">Cuisine équipée</span>
+        </div>
+        <div class="gallery-item reveal reveal--delay-2" data-index="5">
+          <div class="gimg-wrap">
+            <img src="img/realisations/image%20fenetre%20velux.png" alt="Pose Velux & Fenêtres — Chrono Pose" loading="lazy">
+            <div class="goverlay"><span class="gzoom">+</span></div>
+          </div>
+          <span class="gcaption">Velux &amp; Fenêtres</span>
+        </div>
+        <div class="gallery-item reveal" data-index="6">
+          <div class="gimg-wrap">
+            <img src="img/realisations/image%20toiture1.jpg.jpeg" alt="Réfection toiture — Chrono Pose" loading="lazy">
+            <div class="goverlay"><span class="gzoom">+</span></div>
+          </div>
+          <span class="gcaption">Toiture</span>
+        </div>
+        <div class="gallery-item reveal reveal--delay-1" data-index="7">
+          <div class="gimg-wrap">
+            <img src="img/realisations/image%20toiture2.jpeg" alt="Toiture rénovée — Chrono Pose" loading="lazy">
+            <div class="goverlay"><span class="gzoom">+</span></div>
+          </div>
+          <span class="gcaption">Toiture rénovée</span>
+        </div>
+        <div class="gallery-item reveal reveal--delay-2" data-index="8">
+          <div class="gimg-wrap">
+            <img src="img/realisations/image%20cheminer.jpg.jpeg" alt="Cheminée & Extérieur — Chrono Pose" loading="lazy">
+            <div class="goverlay"><span class="gzoom">+</span></div>
+          </div>
+          <span class="gcaption">Cheminée / Extérieur</span>
+        </div>
+      </div>
+      <div class="gallery-footer reveal">
+        <p>Vous souhaitez un résultat similaire ?</p>
+        <button class="btn-primary js-open-devis">Demander un devis gratuit</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ GARANTIES ════ -->
+  <section class="section section-garanties" id="garanties">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge--blue">Nos garanties</span>
+        <h2 class="section-title section-title--light">Travaillez en toute confiance</h2>
+      </div>
+      <div class="garanties-grid">
+        <div class="garantie-card reveal">
+          <div class="gc-icon">
+            <img src="img/logo-rge.png" alt="Label RGE"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="gc-icon-fb">RGE</div>
+          </div>
+          <h3 class="gc-title">Label RGE</h3>
+          <p class="gc-desc">Reconnu Garant de l'Environnement — ouvre droit aux aides de l'État (MaPrimeRénov', CEE) pour vos travaux.</p>
+        </div>
+        <div class="garantie-card garantie-card--main reveal reveal--delay-1">
+          <div class="gc-icon">
+            <svg viewBox="0 0 56 56" fill="none"><path d="M28 4L6 14V28C6 41 16 51 28 54C40 51 50 41 50 28V14L28 4Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 28L25 33L36 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="gc-title">Garantie Décennale</h3>
+          <p class="gc-desc">Tous nos travaux couverts pendant 10 ans contre tout vice de construction ou malfaçon. Attestation remise à la signature.</p>
+        </div>
+        <div class="garantie-card reveal reveal--delay-2">
+          <div class="gc-icon">
+            <svg viewBox="0 0 56 56" fill="none"><rect x="6" y="10" width="44" height="36" rx="4" stroke="currentColor" stroke-width="2.5"/><path d="M6 22H50" stroke="currentColor" stroke-width="2.5"/><path d="M17 34L23 40L39 28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="gc-title">Devis gratuit</h3>
+          <p class="gc-desc">Déplacement gratuit pour évaluer votre projet. Devis détaillé, transparent, sans frais cachés ni engagement.</p>
+        </div>
+        <div class="garantie-card reveal reveal--delay-3">
+          <div class="gc-icon">
+            <svg viewBox="0 0 56 56" fill="none"><circle cx="28" cy="28" r="22" stroke="currentColor" stroke-width="2.5"/><path d="M28 16V28L36 34" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="gc-title">Délais respectés</h3>
+          <p class="gc-desc">Chaque chantier est planifié avec soin. Nous tenons nos délais et vous informons à chaque étape.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ FAQ ════ -->
+  <section class="section section-faq" id="faq">
+    <div class="container container--narrow">
+      <div class="section-header reveal">
+        <span class="badge">FAQ</span>
+        <h2 class="section-title">Questions fréquentes</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false"><span>Dans quelles zones intervenez-vous ?</span><span class="faq-ico" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Nous intervenons dans tout le <strong>Nord (59)</strong> et le <strong>Pas-de-Calais (62)</strong> — Lille, Roubaix, Tourcoing, Valenciennes, Douai, Lens, Arras et alentours. Contactez-nous pour vérifier votre commune.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false"><span>Comment obtenir un devis ?</span><span class="faq-ico" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>C'est <strong>gratuit</strong>. Remplissez notre formulaire ou appelez le <strong>06 99 42 10 64</strong>. Nous nous déplaçons sur votre chantier, évaluons les travaux et vous remettons un devis détaillé sans engagement.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false"><span>Quels types de travaux réalisez-vous ?</span><span class="faq-ico" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Toiture, salle de bain clé en main, carrelage, cuisine, peinture, enduit, placo, cloisons, façades. En résumé : <strong>du sol au toit</strong>, nous gérons tout.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false"><span>Quels sont vos délais ?</span><span class="faq-ico" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Variable selon l'ampleur du chantier. Pour une salle de bain complète : <strong>5 à 10 jours ouvrés</strong>. Nous établissons un planning détaillé lors du devis et nous engageons à le respecter.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false"><span>Êtes-vous assurés ?</span><span class="faq-ico" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Oui. Chrono Pose dispose d'une <strong>assurance décennale</strong> couvrant tous nos travaux pendant 10 ans. L'attestation vous est remise dès la signature du devis.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false"><span>Y a-t-il des aides disponibles ?</span><span class="faq-ico" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Selon vos travaux, vous pouvez bénéficier de <strong>MaPrimeRénov'</strong>, des <strong>CEE</strong> ou de la <strong>TVA réduite à 10%</strong>. Notre label RGE vous ouvre droit à ces dispositifs. Nous vous accompagnons dans vos démarches.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ CONTACT CTA ════ -->
+  <section class="section section-contact" id="contact">
+    <div class="contact-diagonal"></div>
+    <div class="container">
+      <div class="contact-inner reveal">
+        <div class="contact-text">
+          <span class="badge badge--blue">Prêt à démarrer ?</span>
+          <h2 class="section-title section-title--light">Votre projet mérite<br>le meilleur</h2>
+          <p class="contact-tagline">Réponse rapide · Déplacement gratuit · Sans engagement</p>
+        </div>
+        <div class="contact-block">
+          <div class="contact-infos">
+            <div class="cinfo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>9 rue Charles Péguy, 59000 Lille</span>
+            </div>
+            <div class="cinfo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.5a16 16 0 0 0 6 6z"/></svg>
+              <a href="tel:0699421064">06 99 42 10 64</a>
+            </div>
+            <div class="cinfo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:chronopose59@gmail.com">Chronopose59@gmail.com</a>
+            </div>
+            <div class="cinfo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>Disponible 7j/7 — réponse rapide</span>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <button class="btn-hero js-open-devis">Demander un devis gratuit</button>
+            <a href="tel:0699421064" class="btn-hero-outline">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.5a16 16 0 0 0 6 6z"/></svg>
+              Appeler maintenant
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ FOOTER ════ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="img/logo.png" alt="Logo Chrono Pose" class="footer-logo-img">
+          <div>
+            <div class="footer-name">CHRONO POSE</div>
+            <div class="footer-slogan">La maîtrise du chantier. Du sol au toit.</div>
+          </div>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4 class="footer-col-title">Services</h4>
+            <ul>
+              <li><a href="#services">Toiture</a></li>
+              <li><a href="#services">Salle de bain</a></li>
+              <li><a href="#services">Carrelage</a></li>
+              <li><a href="#services">Cuisine</a></li>
+              <li><a href="#services">Peinture &amp; Enduit</a></li>
+              <li><a href="#services">Façades</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Entreprise</h4>
+            <ul>
+              <li><a href="#apropos">À propos</a></li>
+              <li><a href="#realisations">Réalisations</a></li>
+              <li><a href="#garanties">Nos garanties</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><button class="footer-link-btn js-open-devis">Devis gratuit</button></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Contact</h4>
+            <ul>
+              <li><a href="tel:0699421064">06 99 42 10 64</a></li>
+              <li><a href="mailto:chronopose59@gmail.com">Chronopose59@gmail.com</a></li>
+              <li class="footer-addr">9 rue Charles Péguy<br>59000 Lille</li>
+              <li>Nord (59) · Pas-de-Calais (62)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <a href="#">Mentions légales</a>
+          <a href="#">Confidentialité</a>
+          <a href="#">CGV</a>
+        </div>
+        <div class="footer-copy">© 2025 Chrono Pose — Zarrou Zine. Tous droits réservés.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════ MODAL DEVIS ════ -->
+  <div class="modal-overlay" id="modal-devis" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Fermer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-head">
+        <img src="img/logo.png" alt="Logo Chrono Pose" class="modal-logo-img">
+        <div>
+          <h2 class="modal-title" id="modal-title">Demande de devis gratuit</h2>
+          <p class="modal-sub">Réponse rapide · Sans engagement · Déplacement gratuit</p>
+        </div>
+      </div>
+      <form class="devis-form" id="devis-form"
+            action="https://formspree.io/f/xlgonqep"
+            method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-nom">Nom <span>*</span></label>
+            <input type="text" id="f-nom" name="nom" placeholder="Votre nom" required autocomplete="family-name">
+          </div>
+          <div class="form-group">
+            <label for="f-prenom">Prénom <span>*</span></label>
+            <input type="text" id="f-prenom" name="prenom" placeholder="Votre prénom" required autocomplete="given-name">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-tel">Téléphone <span>*</span></label>
+            <input type="tel" id="f-tel" name="telephone" placeholder="06 XX XX XX XX" required autocomplete="tel">
+          </div>
+          <div class="form-group">
+            <label for="f-email">Email <span>*</span></label>
+            <input type="email" id="f-email" name="email" placeholder="votre@email.fr" required autocomplete="email">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="f-travaux">Type de travaux <span>*</span></label>
+          <select id="f-travaux" name="type_travaux" required>
+            <option value="" disabled selected>Sélectionnez votre projet</option>
+            <option value="toiture">Toiture</option>
+            <option value="salle-de-bain">Salle de bain</option>
+            <option value="carrelage">Carrelage</option>
+            <option value="cuisine">Cuisine</option>
+            <option value="peinture-enduit">Peinture &amp; Enduit</option>
+            <option value="placo">Placo &amp; Cloisons</option>
+            <option value="facade">Façade</option>
+            <option value="renovation-complete">Rénovation complète</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="f-message">Description du projet <span>*</span></label>
+          <textarea id="f-message" name="message" rows="4"
+                    placeholder="Surface en m², ville, budget estimé, délai souhaité..."
+                    required></textarea>
+        </div>
+        <div class="form-footer-row">
+          <p class="form-legal">Vos données sont utilisées uniquement pour vous recontacter.</p>
+          <button type="submit" class="btn-submit" id="btn-submit">
+            <span class="submit-text">Envoyer ma demande</span>
+            <span class="submit-arr" aria-hidden="true">→</span>
+          </button>
+        </div>
+        <div class="form-success" id="form-success" hidden>
+          <img src="img/logo.png" alt="Logo Chrono Pose" class="form-success-logo">
+          <svg class="form-success-check" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+          <strong>Merci !</strong>
+          <p>L'équipe Chrono Pose a bien reçu votre demande et vous recontacte <span>sous 24h</span>.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ════ LIGHTBOX ════ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lightbox-close" aria-label="Fermer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <button class="lb-prev" id="lightbox-prev" aria-label="Précédent">&#8249;</button>
+    <div class="lb-content">
+      <img class="lb-img" id="lightbox-img" src="" alt="">
+      <span class="lb-caption" id="lightbox-caption"></span>
+    </div>
+    <button class="lb-next" id="lightbox-next" aria-label="Suivant">&#8250;</button>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
